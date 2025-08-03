@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+<meta charset="ISO-8859-1">
+<title>Result</title>
+</head>
+<body>
+<h2 th:if="${selectedCountry=='India'}">You selected India</h2>
+<h2 th:if="${selectedCountry!='India'}">You selected Other country</h2>
+
+<p><strong>Selected : </strong><span th:text="${selectedCountry}"></span></p>
+<a href="/country-form">Go back</a>
+
+</body>
+</html>

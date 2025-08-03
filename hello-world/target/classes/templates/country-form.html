@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+<meta charset="ISO-8859-1">
+<title>Insert title here</title>
+</head>
+<body>
+	<h2>Select a country</h2>
+	<form action="/submit-country" method="post">
+		<select name="country" required>
+			<option value="" disabled selected>Select Country</option>
+			<option th:each="c : ${countries}" th:value="${c}" th:text="${c}"></option>
+		</select>
+		<button type="submit">Submit</button>
+	</form>
+</body>
+</html>

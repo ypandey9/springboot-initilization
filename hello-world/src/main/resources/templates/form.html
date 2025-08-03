@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+<meta charset="UTF-8">
+<title>Radio and Checkbox Form</title>
+</head>
+<body>
+<h2>User Information</h2>
+<form action="/result2" method="post">
+<label>Gender :</label><br>
+<input type="radio" name="gender" value="Male" required>Male<br>
+<input type="radio" name="gender" value="Female" required>Female<br>
+<input type="radio" name="gender" value="Other" required>Other<br>
+
+<!-- Skills checkboxes -->
+
+<label>Skills :</label><br>
+<input type="checkbox" name="skills" value="Java">Java<br>
+<input type="checkbox" name="skills" value="Python">Python<br>
+<input type="checkbox" name="skills" value="Javascript">Javascript<br>
+<input type="checkbox" name="skills" value="SQL">SQL<br>
+<button type="submit">Submit</button>
+</form>
+
+</body>
+</html>

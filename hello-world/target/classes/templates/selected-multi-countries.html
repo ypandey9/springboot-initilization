@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+  <meta charset="UTF-8">
+  <title>Selected Countries</title>
+</head>
+<body>
+
+  <h2>You selected <span th:text="${count}">0</span> country(ies):</h2>
+
+  <ul>
+    <li th:each="c : ${selectedCountries}" th:text="${c}"></li>
+  </ul>
+
+  <a href="/multi-select">Go Back</a>
+</body>
+</html>

@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+<title>Test Program</title>
+</head>
+<body>
+<h2>Select your county</h2>
+<form action="/result" method="post">
+<select name="country">
+<option th:each="country : ${countries}" th:value="${country}" th:text="${country}"></option>
+</select>
+<button type="submit">Submit</button>
+</form>
+</body>
+</html>

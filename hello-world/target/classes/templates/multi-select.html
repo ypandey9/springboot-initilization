@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+  <meta charset="UTF-8">
+  <title>Select Multiple Countries</title>
+</head>
+<body>
+  <h2>Select Multiple Countries</h2>
+  <form action="/show-selected" method="post">
+    <select name="countries" multiple size="5" required>
+      <option th:each="c : ${countries}" th:value="${c}" th:text="${c}"></option>
+    </select>
+    <br><br>
+    <button type="submit">Submit</button>
+  </form>
+</body>
+</html>

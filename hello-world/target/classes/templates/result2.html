@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+<meta charset="ISO-8859-1">
+<title>Display Radio and Checkbox Result</title>
+</head>
+<body>
+<h2>Submitted data</h2>
+<p><strong>Gender : </strong><span th:text="${gender}"></span></p>
+<p><strong>Skills :</strong>
+<ul>
+<li th:each="skill : ${skills}" th:text="${skill}"></li>
+</ul>
+ <a href="/form">Go Back</a>
+</body>
+</html>
